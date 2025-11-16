@@ -1,0 +1,34 @@
+body {
+    background: #f3f3f3;
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input, button {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+button {
+    border: none;
+    cursor: pointer;
+}
+.boton {
+    display: inline-block;
+    padding: 15px;
+    background: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 8px;
+}

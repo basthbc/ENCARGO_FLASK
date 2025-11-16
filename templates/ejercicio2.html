@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<h2>Ejercicio 2: Nombre más largo</h2>
+<form action="/resultado2" method="POST">
+    <input type="text" name="nombre1" placeholder="Primer nombre" required>
+    <input type="text" name="nombre2" placeholder="Segundo nombre" required>
+    <input type="text" name="nombre3" placeholder="Tercer nombre" required>
+    <button type="submit">Enviar</button>
+</form>
+{% endblock %}

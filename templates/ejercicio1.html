@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<h2>Ejercicio 1: Promedio y Estado</h2>
+<form action="/resultado1" method="POST">
+    <input type="number" name="nota1" placeholder="Nota 1 (10-70)" required>
+    <input type="number" name="nota2" placeholder="Nota 2 (10-70)" required>
+    <input type="number" name="nota3" placeholder="Nota 3 (10-70)" required>
+    <input type="number" name="asistencia" placeholder="Asistencia (0-100)" required>
+    <button type="submit">Enviar</button>
+</form>
+{% endblock %}
